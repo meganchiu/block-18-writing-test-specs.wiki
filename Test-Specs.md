@@ -52,3 +52,15 @@
 # Functional Tests
 
 ## A shopping cart checkout feature that allows a user to check out as a guest (without an account), or as a logged-in user. They should be allowed to do either, but should be asked if they want to create an account or log in if they check out as a guest.
+1. When a user clicks "Check Out" with an empty cart, they should see a message that says, "Your cart is empty," and they should not be able to proceed to checkout.
+2. When a user declines to create an account during guest checkout, the order should still get processed without account creation.
+3. When a user that is logged in clicks "Check Out", they should see pre-saved shipping and payment info if available.
+4. When a user that is logged in clicks "Place Order" to confirm their order, the order should be processed and they should see an order confirmation page.
+5. When a guest user clicks "Check Out", they should see the option to log in or create an account before proceeding as a guest.
+6. When a user changes item quantity in cart during checkout, total price should update.
+7. When a user removes item from cart during checkout, item should be removed and total price should update.
+8. When a user enters invalid payment info, they should see an error message and should not be allowed to place the order.
+9. When a logged in user places an order, their payment and shipping info are saved (if they opted to save it).
+10. When a guest user chooses to create an account at checkout, their payment and shipping info are saved.
+11. When a user adds items to their cart and logs out, the cart items should still be there when they log back in.
+12. When a user tries to check out and their cart contains an item that became out of stock, they should see a message indicating that the item is not available and they should not be able to complete the order with that item.
